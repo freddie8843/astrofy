@@ -3,6 +3,26 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 const publications = [
   {
+    title: "How Much Evidence Is Enough? Multi-Objective Design for GPU-Diagnostic Agents",
+    venue: "Rongfei Shao, Waverly Wei · Accepted at the MultiRobust, A2NetOps and HAIC Workshops, AAAI 2027",
+    date: "December 2026",
+    link: "",
+    abstract: `
+Studies how much evidence an AI agent should collect before acting on its own, using GPU server
+failures as the test case.
+`
+  },
+  {
+    title: "Balancing Accuracy, Interpretability, and Uncertainty: Statistical Epistemic Trees with Noisy LLM Judges",
+    venue: "Rongfei Shao, Waverly Wei · Accepted at the MultiRobust Workshop, AAAI 2027",
+    date: "December 2026",
+    link: "",
+    abstract: `
+Presents a more reliable way to label short-form videos with LLMs, flagging unclear cases for
+human review.
+`
+  },
+  {
     title: "A New Method to Reduce Near-Infrared Data of Palomar Observatory",
     venue: "International Conference on Applied Physics and Mathematics (ICAPM)",
     date: "May 25, 2022",
@@ -37,13 +57,15 @@ over 200 newly collected quasar spectra.
           {paper.abstract}
         </p>
 
-        <a
-          href={paper.link}
-          target="_blank"
-          class="btn btn-sm btn-outline"
-        >
-          View publication
-        </a>
+        {paper.link && (
+          <a
+            href={paper.link}
+            target="_blank"
+            class="btn btn-sm btn-outline"
+          >
+            View publication
+          </a>
+        )}
       </article>
     ))}
   </section>

@@ -13,6 +13,7 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
     I'm Fred (Rongfei) Shao, a Data Science and Applied & Computational Math student at USC with a strong foundation in backend engineering, infrastructure automation, and data analysis.
     I’ve contributed to large-scale system reliability projects, including BDMS at UCloud—enabling one-click deployment and lifecycle automation for Kafka, Etcd, and Elasticsearch, reducing delivery time from 3 days to 0.5 hr across 176 clusters and 600+ nodes.
     I’ve also built cost analysis pipelines and improved reliability across MySQL, MongoDB, and RocketMQ, and received UCloud’s internal Luban Award (鲁班奖) for innovation and impact.
+    Most recently, I was an SRE intern at TikTok working on GPU server reliability, and I will join full time as a Production System Engineer in June 2027. At USC Marshall, I research reliable LLM agents and LLM judges.
   </div>
 
   <!-- EDUCATION -->
@@ -43,26 +44,32 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   <div class="time-line-container mb-10">
     <TimeLineElement
       title="TikTok — Site Reliability Engineer Intern"
-      subtitle="Dec 2025 – Present · San Jose, CA · Incoming 2026 Summer"
-    />
+      subtitle="May 2026 – Aug 2026 · San Jose, CA"
+    >
+      Built a visual break-fix dashboard bringing internal platforms and APIs together, helping reduce the fault-ticket backlog by nearly 70%.
+      Automated triage across five GPU machine types, cutting daily fault investigation time by about 60% while keeping humans in the loop at high-risk checkpoints.
+      Handled real-time incident response for machine faults and built a break-fix automation agent using real-time validation and adaptive polling.
+    </TimeLineElement>
 
     <TimeLineElement
       title="USC Marshall School of Business — Research Assistant"
       subtitle="Sep 2025 – Present · Los Angeles, CA"
     >
-      Executed an end-to-end data pipeline using Google’s Gemini AI to categorize and extract structured data from YouTube videos focused on Alzheimer’s patient–caregiver interactions. Utilized Python with the YouTube Data API and Gemini API; performed human-in-the-loop validation and correction to ensure dataset accuracy.
+      Designed an epistemic tree that treats LLM judges as noisy measurements, reaching 90.4% routing accuracy on financial TikTok videos (vs. 80.4% for a single LLM) and flagging ambiguous cases for human review.
+      Designed an LLM agent for GPU break-fix diagnosis that decides when it has enough evidence to act, tested on 5,156 simulated incidents.
+      Earlier, executed an end-to-end data pipeline using Google’s Gemini AI to categorize and extract structured data from YouTube videos focused on Alzheimer’s patient–caregiver interactions. Utilized Python with the YouTube Data API and Gemini API; performed human-in-the-loop validation and correction to ensure dataset accuracy.
     </TimeLineElement>
 
     <TimeLineElement
       title="Trojan Archery at USC — Team Captain"
-      subtitle="Oct 2023 – Present · Los Angeles, CA"
+      subtitle="Sep 2023 – Present · Los Angeles, CA"
     >
-      USC Trojan Archery compound bow team captain.
+      USC Trojan Archery compound bow team captain. Placed 2nd at Fivics Collegiate Target Regionals and 3rd at the SoCal Indoor Collegiate Championship (2024).
     </TimeLineElement>
 
     <TimeLineElement
       title="UCloud — Site Reliability Engineer Intern"
-      subtitle="May 2025 – Sep 2025 · Yangpu District, Shanghai, China"
+      subtitle="May 2025 – Aug 2025 · Yangpu District, Shanghai, China"
     >
       Standardized and automated deployment and lifecycle management for Kafka/Etcd/Elasticsearch; reduced delivery time from 3 days to 0.5 hr across 176 clusters and 600+ nodes; enabled future support for 6,000+ instances (Redis/MySQL in progress). Received internal Luban Award (鲁班奖) for innovation and impact.
       Built a Python automation pipeline integrating REST APIs to aggregate resource usage from global clusters, apply regional pricing models, and generate Excel cost reports—improving billing accuracy and boosting profit by ~2%.
@@ -71,15 +78,15 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
     </TimeLineElement>
 
     <TimeLineElement
-      title="Dream Schools AI — Founder Software Engineer"
-      subtitle="May 2025 – Aug 2025 · Seattle, WA"
+      title="Dream Schools AI — SWE Intern"
+      subtitle="May 2025 – Aug 2025 · Remote"
     >
       Designed a web crawler algorithm using image recognition and machine learning models to build a robust database and improve education consulting accuracy for clients.
     </TimeLineElement>
 
     <TimeLineElement
-      title="Phalanx Analysis Group — Data Analyst"
-      subtitle="Feb 2025 – Apr 2025 · San Francisco Bay Area"
+      title="Phalanx Analysis Group — Data Analyst Intern"
+      subtitle="Feb 2025 – May 2025 · Los Angeles, CA"
     >
       Analyzed the U.S. restaurant industry using three years of data; identified YoY trends by sales growth, business size, emerging brands, and rankings; noted post-COVID rise of low-cost fast-food (boba/cafés/bakeries) and 2024 saturation; recommended data-driven reporting and strategy opportunities.
     </TimeLineElement>
@@ -92,8 +99,8 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
     </TimeLineElement>
 
     <TimeLineElement
-      title="Tsinghua University — Assistant Product Development Engineer"
-      subtitle="Jun 2024 – Jul 2024 · Suzhou, Jiangsu, China"
+      title="Tsinghua University — Assistant Product Development Engineer Intern"
+      subtitle="Jun 2024 – Aug 2024 · Suzhou, Jiangsu, China"
     >
       Developed and launched a real-time dashboard for autonomous prototype vehicle testing using Vue.js, HTML, ECharts, and MongoDB; integrated telemetry and road test data with backend and computer vision teams to support monitoring, troubleshooting, and field trials.
     </TimeLineElement>
@@ -176,6 +183,8 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   </div>
 
   <ul class="list-disc mx-6 mb-10 grid gap-2">
+    <li>How Much Evidence Is Enough? Multi-Objective Design for GPU-Diagnostic Agents (MultiRobust, A2NetOps and HAIC Workshops, AAAI 2027)</li>
+    <li>Balancing Accuracy, Interpretability, and Uncertainty: Statistical Epistemic Trees with Noisy LLM Judges (MultiRobust Workshop, AAAI 2027)</li>
     <li>A New Method to Reduce Near-Infrared data of Palomar Observatory</li>
   </ul>
 </BaseLayout>
